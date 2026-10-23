@@ -13,6 +13,9 @@
 
 ![Zenith Screenshot](assets/screenshot.png)
 
+> [!NOTE]
+> Updated for VS Code [Modern UI](https://code.visualstudio.com/blogs/2026/10/15/modern-ui). The updated themes are backward compatible, but you can switch to "Zenith (Legacy)" or "Zenith Neutral (Legacy)" if you prefer the old style.
+
 ## Installation
 
 1. Install theme from the VS Code Marketplace ([direct link](https://marketplace.visualstudio.com/items?itemName=britown.vscode-theme-zenith))
@@ -22,17 +25,46 @@
 
 ## Suggested settings
 
+**Editor tabs**
+
+VS Code themes cannot customize the hover background for Modern UI's default "connected" editor tabs. They also cannot add a bottom border without it crossing the active tab. Use the settings below as workarounds for your chosen `workbench.experimental.modernUIEditorTabStyle`:
+
+```json
+"workbench.colorCustomizations": {
+  "[Zenith]": {
+    // Connected tabs (default)
+    "modernEditorTab.activeHoverBackground": "#161a1d",
+    "modernEditorTab.hoverBackground": "#00000000",
+
+    // Pill tabs
+    // "editorGroupHeader.border": "#2c3338",
+    // "tab.inactiveForeground": "#99a3ab",
+    // "tab.unfocusedInactiveForeground": "#99a3ab"
+  },
+  "[Zenith Neutral]": {
+    // Connected tabs (default)
+    "modernEditorTab.activeHoverBackground": "#191919",
+    "modernEditorTab.hoverBackground": "#00000000",
+
+    // Pill tabs
+    // "editorGroupHeader.border": "#323232",
+    // "tab.inactiveForeground": "#a2a2a2",
+    // "tab.unfocusedInactiveForeground": "#a2a2a2"
+  }
+}
+```
+
 **Font**
 
 The font in the screenshot is [JetBrains Mono](https://www.jetbrains.com/lp/mono/) with these these settings:
 
 ```json
 "editor.fontFamily": "JetBrains Mono",
-"editor.fontLigatures": true, // If you want ligatures
+"editor.fontLigatures": true, // If you want ligatures.
 "editor.fontSize": 13,
 
 "terminal.integrated.fontFamily": "JetBrains Mono",
-"terminal.integrated.fontLigatures": true // If you want ligatures
+"terminal.integrated.fontLigatures": true, // If you want ligatures.
 "terminal.integrated.fontSize": 13,
 "terminal.integrated.lineHeight": 1.1,
 ```
@@ -40,17 +72,19 @@ The font in the screenshot is [JetBrains Mono](https://www.jetbrains.com/lp/mono
 **UI elements**
 
 ```json
-// Tone down the use of colors in Explorer and Editor:
+// Tone down the use of colors in Explorer and Editor.
 "explorer.decorations.colors": false,
 "outline.problems.colors": false,
 "workbench.editor.decorations.colors": false,
-"editor.bracketPairColorization.enabled": false
+"editor.bracketPairColorization.enabled": false,
 
-// Align icons in Explorer, adjust width of resize indicators, extend editor line highlight into gutter
+// Extend Editor line highlight into gutter, adjust Scrollbar and resize indicator (Sash) sizes, and align Explorer file icons.
+"editor.renderLineHighlight": "all",
+"editor.scrollbar.horizontalScrollbarSize": 10,
+"editor.scrollbar.verticalScrollbarSize": 10,
 "workbench.tree.indent": 18,
 "workbench.tree.renderIndentGuides": "none",
 "workbench.sash.size": 2,
-"editor.renderLineHighlight": "all",
 ```
 
 **Extensions**
@@ -68,50 +102,7 @@ Apply these you use the following extensions:
 
 **Other**
 
-All of the theme-related and layout tweaks I use can be found in [suggested-settings.json](https://github.com/bkuzmanoski/vscode-theme-zenith/blob/main/suggested-settings.json) for easy copy-and-pasting.
-
-## Customization
-
-**Add a blue accent to the top active editor tabs**
-
-```json
-"workbench.colorCustomizations": {
-  "[Zenith]": {
-    "tab.activeBorderTop": "#61abda"
-  }
-},
-```
-
-**Remove the border around matching bracket pairs**
-
-```json
-"workbench.colorCustomizations": {
-  "[Zenith]": {
-    "editorBracketMatch.border": "#00000000",
-    "editorBracketMatch.background": "#ccebff28" // Highlight their background color instead
-  }
-},
-```
-
-**Highlight quotation marks/backticks surrounding strings in green**
-
-```json
-"editor.tokenColorCustomizations": {
-  "[Zenith]": {
-    "textMateRules": [
-      {
-        "scope": [
-          "punctuation.definition.string",
-          "punctuation.definition.raw"
-        ],
-        "settings": {
-          "foreground": "#64b280"
-        }
-      }
-    ]
-  }
-},
-```
+[suggested-settings.json](https://github.com/bkuzmanoski/vscode-theme-zenith/blob/main/suggested-settings.json) contains these and other theme- and layout-related settings for easy copy-and-pasting.
 
 ## Acknowledgments
 
