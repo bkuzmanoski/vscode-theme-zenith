@@ -831,7 +831,7 @@
     "tab.unfocusedHoverBackground": "#ffffff10",
     "tab.unfocusedInactiveForeground": "#6e6e6e",
     "tab.unfocusedInactiveModifiedBorder": "#61abda80",
-    "terminal.ansiBlack": "#1e1e1e",
+    "terminal.ansiBlack": "#191919",
     "terminal.ansiBlue": "#61abda",
     "terminal.ansiBrightBlack": "#6e6e6e",
     "terminal.ansiBrightBlue": "#7fc9f8",
