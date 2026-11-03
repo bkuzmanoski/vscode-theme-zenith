@@ -484,7 +484,7 @@
     "editorSuggestWidget.selectedBackground": "#ffffff18",
     "editorUnnecessaryCode.opacity": "#00000080",
     "editorWarning.foreground": "#d68c67",
-    "editorWhitespace.foreground": "#464646",
+    "editorWhitespace.foreground": "#8e8e8e",
     "editorWidget.background": "#343434",
     "editorWidget.border": "#404040",
     "editorWidget.resizeBorder": "#00000000",
