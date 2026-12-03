@@ -3,10 +3,11 @@
   "workbench.colorCustomizations": {
     "[Zenith]": {
       // Connected tabs (default)
-      "modernEditorTab.activeHoverBackground": "#161a1d",
       "modernEditorTab.hoverBackground": "#00000000"
 
       // Pill tabs
+      // "modernEditorTab.activeBackground": "#d7efff18",
+      // "modernEditorTab.activeHoverBackground": "#d7efff1a",
       // "editorGroupHeader.border": "#32393e",
       // "tab.inactiveForeground": "#99a3ab",
       // "tab.unfocusedInactiveForeground": "#99a3ab",
@@ -16,10 +17,11 @@
     },
     "[Zenith Neutral]": {
       // Connected tabs (default)
-      "modernEditorTab.activeHoverBackground": "#191919",
       "modernEditorTab.hoverBackground": "#00000000"
 
       // Pill tabs
+      // "modernEditorTab.activeBackground": "#ffffff16",
+      // "modernEditorTab.activeHoverBackground": "#ffffff18",
       // "editorGroupHeader.border": "#383838",
       // "tab.inactiveForeground": "#a2a2a2",
       // "tab.unfocusedInactiveForeground": "#a2a2a2",

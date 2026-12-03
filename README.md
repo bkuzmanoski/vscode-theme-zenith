@@ -29,26 +29,26 @@
 
 VS Code supports **connected** (default) and **pill** tabs via `workbench.experimental.modernUIEditorTabStyle`. Add the color overrides for your tab style:
 
-- **Connected tabs (default):** VS Code ignores a theme's hover colors for connected editor tabs, so they need to be set in your settings.
+- **Connected tabs (default):** Hides the hover background on inactive editor tabs. VS Code ignores a theme's hover color for connected editor tabs, so it needs to be set in your settings.
 
   ```json
   "workbench.colorCustomizations": {
     "[Zenith]": {
-      "modernEditorTab.activeHoverBackground": "#161a1d",
       "modernEditorTab.hoverBackground": "#00000000"
     },
     "[Zenith Neutral]": {
-      "modernEditorTab.activeHoverBackground": "#191919",
       "modernEditorTab.hoverBackground": "#00000000"
     }
   }
   ```
 
-- **Pill tabs:** Adjusts tab colors and adds a bottom border (omitted from the theme so it doesn't cross the active connected tab).
+- **Pill tabs:** Highlights the active editor tab (the theme matches it to the editor for connected tabs), adjusts tab colors, and adds a bottom border (omitted from the theme so it doesn't cross the active connected tab).
 
   ```json
   "workbench.colorCustomizations": {
     "[Zenith]": {
+      "modernEditorTab.activeBackground": "#d7efff18",
+      "modernEditorTab.activeHoverBackground": "#d7efff1a",
       "editorGroupHeader.border": "#32393e",
       "tab.inactiveForeground": "#99a3ab",
       "tab.unfocusedInactiveForeground": "#99a3ab",
@@ -57,6 +57,8 @@ VS Code supports **connected** (default) and **pill** tabs via `workbench.experi
       "modernTab.hoverBackground": "#d7efff11"
     },
     "[Zenith Neutral]": {
+      "modernEditorTab.activeBackground": "#ffffff16",
+      "modernEditorTab.activeHoverBackground": "#ffffff18",
       "editorGroupHeader.border": "#383838",
       "tab.inactiveForeground": "#a2a2a2",
       "tab.unfocusedInactiveForeground": "#a2a2a2",
